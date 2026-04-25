@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: black;
+}
+
+#root {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+.naruto-hands__video,
+.naruto-hands__canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  transform: scaleX(-1);
+}
+
+.naruto-hands__canvas {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.naruto-hands__darkness {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(10, 5, 0, 0.3);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.naruto-hands__fx {
+  position: absolute;
+  height: auto;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  display: none;
+  mix-blend-mode: screen;
+  z-index: 20;
+}
+
+.naruto-hands__fx--naruto {
+  width: 1600px;
+}
+
+.naruto-hands__fx--sasuke {
+  width: 2400px;
+}
